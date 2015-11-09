@@ -16,6 +16,8 @@ Before you push any commit, make sure you run nosetests. The easiest way to do i
 
     git clone https://github.com/pmbuko/KerbMinder.git
     cd KerbMinder
+    sudo easy_install pip
+    sudo pip install virtualenv
     virtualenv build/venv
     source build/venv/bin/activate
     pip install -r requirements.txt
