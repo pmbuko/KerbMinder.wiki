@@ -18,7 +18,7 @@ Before you push any commit, make sure you run nosetests. The easiest way to do i
     cd KerbMinder
     sudo easy_install pip
     sudo pip install virtualenv
-    virtualenv build/venv
+    virtualenv build/venv --system-site-packages
     source build/venv/bin/activate
     pip install -r requirements.txt
     nosetests --with-coverage --cover-package=KerbMinder Library/Application\ Support/crankd/
